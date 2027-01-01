@@ -427,3 +427,9 @@ This project was trained and inspired using the following resource:
 - [YOLO Training Notebook by EdjeElectronics](https://colab.research.google.com/github/EdjeElectronics/Train-and-Deploy-YOLO-Models/blob/main/Train_YOLO_Models.ipynb#scrollTo=IcoBAeHXa86W)
 
 Special thanks to **EdjeElectronics** for providing an excellent step-by-step guide for training and deploying YOLO models.
+
+## Licence
+
+© 2026 Sanskar Tiwari. All rights reserved. You may view this project, but you need my written permission to use any part of it. See [LICENSE](LICENSE).
+
+The model and script are built with Ultralytics YOLO, whose AGPL-3.0 terms still apply.
